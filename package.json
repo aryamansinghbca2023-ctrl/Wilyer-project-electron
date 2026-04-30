@@ -1,0 +1,45 @@
+{
+  "name": "wyler-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node build.js && electron .",
+    "build": "node build.js && electron-builder --win --x64"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.wilyer.digitalsignage",
+    "productName": "WilyerSignagePlayer",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true
+    },
+    "files": [
+      "dist/**/*",
+      "assets/**/*",
+      "package.json"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "copyfiles": "^2.4.1",
+    "electron": "^28.3.3",
+    "electron-builder": "^26.8.1",
+    "typescript": "^6.0.3"
+  }
+}

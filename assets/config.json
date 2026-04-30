@@ -1,0 +1,87 @@
+{
+  "type": "playable_data",
+  "playable_data": {
+    "status": "fetched",
+    "playlists": [
+      {
+        "playlist_name": "Sample Images Working",
+        "playlist_id": "69a14d886a20f7b3d6227a7b",
+        "duration": null,
+        "layouts": [
+          {
+            "id": "95fbda7d76b448e18069751342aa1eb5",
+            "duration": 87,
+            "displayConditions": {},
+            "config": { "height": 1920, "width": 1080 },
+            "zones": [
+              {
+                "id": "1",
+                "name": null,
+                "config": { "x": 0, "y": 0, "w": 1, "h": 0.8379888268156425, "z": 0 },
+                "content_type": "sequence",
+                "isZoneContentStretchToFitEnabled": true,
+                "isZoneContentMuted": false,
+                "sequence": {
+                  "config": { "id": "1", "name": "", "transition": "none", "type": "sequence" },
+                  "data": [
+                    {
+                      "id": "6994030852cefc88ff8ef46f",
+                      "name": "1000175923_1765964662913_1771307782178.jpg",
+                      "path": "https://d2o2gp3gd28xa2.cloudfront.net/v3/62263c1e14f5a72ee1bdf395/1000175923_1765964662913_1771307782178.jpg",
+                      "duration": 6,
+                      "type": "image",
+                      "size": 0.28,
+                      "displayConditions": {}
+                    },
+                    {
+                      "id": "69708922691dd2d5ec702b1b",
+                      "name": "Mannat_20_Years_Diwali_Video_1761914572623_1_1763035009164_1768982801709.mp4",
+                      "path": "https://d2o2gp3gd28xa2.cloudfront.net/v3/62263c1e14f5a72ee1bdf395/adp_Mannat_20_Years_Diwali_Video_1761914572623_1_1763035009164_1768982801709.mp4",
+                      "duration": 20,
+                      "type": "video",
+                      "size": 12.39,
+                      "displayConditions": {}
+                    },
+                    {
+                      "name": "Wilyer Site",
+                      "id": "69a6b41084e7ec120d7b1612",
+                      "path": "https://wilyer.com",
+                      "duration": 6,
+                      "type": "web",
+                      "data": { "type": "web", "web": { "url": "https://wilyer.com", "viewMode": "desktop", "renderType": "web", "isWebPageTransparent": false } },
+                      "isWebPageTransparent": false,
+                      "displayConditions": {}
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "2",
+                "name": null,
+                "config": { "x": 0, "y": 0.8324022346368715, "w": 1, "h": 0.16759776536312848, "z": 0 },
+                "content_type": "sequence",
+                "isZoneContentStretchToFitEnabled": true,
+                "isZoneContentMuted": false,
+                "sequence": {
+                  "config": { "id": "1", "name": "", "transition": "none", "type": "sequence" },
+                  "data": [
+                    {
+                      "name": "ISE City",
+                      "id": "6980aacc91e7b42e4f194fc6",
+                      "path": "https://widgets.signagecloud.in/widget/6980aacc91e7b42e4f194fc6",
+                      "duration": 10,
+                      "type": "web",
+                      "data": { "type": "web", "web": { "url": "https://widgets.signagecloud.in/widget/6980aacc91e7b42e4f194fc6", "viewMode": "desktop", "renderType": "web", "isWebPageTransparent": true } },
+                      "isWebPageTransparent": true,
+                      "displayConditions": {}
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
